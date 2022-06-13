@@ -22,5 +22,6 @@ Welcome to the ImageUntangler wiki!
 
 * Adding new file readers
 * Other things
+* Running tests
 
 # References and Dependencies
