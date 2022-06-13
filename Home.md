@@ -6,9 +6,9 @@ Welcome to the ImageUntangler wiki!
 ***
 # Usage
 
-Usage tutorial
+[Basic usage tutorial (GUI)](https://github.com/TechnionComputationalMRILab/ImageUntangler/wiki/Basic-usage)
 
-Configuration guide
+[Configuration guide](https://github.com/TechnionComputationalMRILab/ImageUntangler/wiki/Configuration-guide)
 
 # Functions
 
