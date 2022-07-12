@@ -1,7 +1,5 @@
 Developed by the Technion Computational MRI lab, this program reads DICOM MRI images and presents a user-friendly interface for radiologists to measure lengths and generate centerlines.
 
-Developed by Angeleene Ang, Yael Zaffrani, Avraham Kahan, and Moti Freiman.
-
 ***
 # Usage
 
