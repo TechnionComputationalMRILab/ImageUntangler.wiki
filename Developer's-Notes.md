@@ -3,7 +3,7 @@
 - 
 
 
-# Maintenance Notes
+# Maintenance
 
 ## Adding functions to toolbar
 
@@ -45,3 +45,24 @@ The current fix is to round off the value of the recalculated center before calc
 ## others
 
 The rest of the tests in the folder are intended for comparing the the v3 and v4 releases of the software and are now obsolete.
+
+# Advanced Configuration
+
+Can only be configured before building
+
+## Logging format and levels
+
+see `app.config.log.py`
+
+## Timestamp format
+
+Currently set to `DD.MM.YY HH:MM:SS`. Timestamps are saved to the database as UTC and displayed according to local time
+
+Change in `app.config.internal_config.py`
+
+## Background color
+
+Default: `(204 / 255, 204 / 255, 204 / 255)`
+
+Change in `app.config.internal_config.py`
+
