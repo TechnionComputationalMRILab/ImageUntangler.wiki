@@ -1,12 +1,11 @@
-Welcome to the ImageUntangler wiki!
+Developed by the Technion Computational MRI lab, this program reads DICOM MRI images and presents a user-friendly interface for radiologists to measure lengths and generate centerlines.
 
-(This wiki is a work in progress)
-
+Developed by Angeleene Ang, Yael Zaffrani, Avraham Kahan, and Moti Freiman.
 
 ***
 # Usage
 
-[Basic usage tutorial (GUI)](https://github.com/TechnionComputationalMRILab/ImageUntangler/wiki/Basic-usage)
+GUI: Download the latest release and run the .exe file. [Basic usage tutorial](https://github.com/TechnionComputationalMRILab/ImageUntangler/wiki/Basic-usage)
 
 [Configuration guide](https://github.com/TechnionComputationalMRILab/ImageUntangler/wiki/Configuration-guide)
 
@@ -23,5 +22,5 @@ Welcome to the ImageUntangler wiki!
 A pyinstaller spec file is provided for generating an .exe for Windows. The one-folder option is used for speed. Generate and .exe using the command `pyinstaller MainWindow.spec`
 
 * References
-* Dependencies
+* [Dependencies](https://github.com/TechnionComputationalMRILab/ImageUntangler/wiki/Dependencies)
 * [Developer's Notes](https://github.com/TechnionComputationalMRILab/ImageUntangler/wiki/Developer's-Notes)
