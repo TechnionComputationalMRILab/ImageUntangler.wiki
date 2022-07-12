@@ -10,18 +10,14 @@ Welcome to the ImageUntangler wiki!
 
 [Configuration guide](https://github.com/TechnionComputationalMRILab/ImageUntangler/wiki/Configuration-guide)
 
-# Functions
+# Features
 
 ## GUI
 
 ## CLI
 
-# Features
-
 # Development
 
-* Adding new file readers
-* Other things
-* Running tests
-
-# References and Dependencies
+* References
+* Dependencies
+* [Developer's Notes](https://github.com/TechnionComputationalMRILab/ImageUntangler/wiki/Developer's-Notes)
