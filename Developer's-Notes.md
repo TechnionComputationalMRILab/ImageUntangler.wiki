@@ -1,5 +1,16 @@
+# Current Issues
+
+- 
+
+
 # Adding new file readers
+
+
+
+
 # Running tests
+
+Note that running any of the test will cause a vtkOutputWindow afterwards with several warnings. It will either crash by itself or finish showing the warnings. This is a known issue.
 
 The currently available tests (find these under MRICenterline/testing) are as follows:
 
