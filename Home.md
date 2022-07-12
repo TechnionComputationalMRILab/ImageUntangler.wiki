@@ -7,6 +7,8 @@ Developed by Angeleene Ang, Yael Zaffrani, Avraham Kahan, and Moti Freiman.
 
 GUI: Download the latest release and run the .exe file. [Basic usage tutorial](https://github.com/TechnionComputationalMRILab/ImageUntangler/wiki/Basic-usage)
 
+CLI: Run the .exe file with at least one CLI argument. [Usage instructions can be found here](https://github.com/TechnionComputationalMRILab/ImageUntangler/wiki/CLI-usage)
+
 [Configuration guide](https://github.com/TechnionComputationalMRILab/ImageUntangler/wiki/Configuration-guide)
 
 # Features
