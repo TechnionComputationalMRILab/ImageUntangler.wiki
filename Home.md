@@ -13,6 +13,11 @@ CLI: Run the .exe file with at least one CLI argument. [Usage instructions can b
 
 ## GUI
 
+![image](https://user-images.githubusercontent.com/1752285/178527270-3ebccdfc-2392-423b-8a59-eddc8c0af612.png)
+
+![image](https://user-images.githubusercontent.com/1752285/178527643-ed3b221e-484f-4c7b-ba72-58981a7c664c.png)
+
+
 ## CLI
 
 # Development
