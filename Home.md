@@ -5,7 +5,7 @@ Developed by the Technion Computational MRI lab, this program reads DICOM MRI im
 
 GUI: Download the latest release and run the .exe file. [Basic usage tutorial](https://github.com/TechnionComputationalMRILab/ImageUntangler/wiki/Basic-usage)
 
-CLI: Run the .exe file with at least one CLI argument. [Usage instructions can be found here](https://github.com/TechnionComputationalMRILab/ImageUntangler/wiki/CLI-usage)
+CLI: Run the .exe file with at least one CLI argument except `-clean`. [Usage instructions can be found here](https://github.com/TechnionComputationalMRILab/ImageUntangler/wiki/CLI-usage)
 
 [Configuration guide](https://github.com/TechnionComputationalMRILab/ImageUntangler/wiki/Configuration-guide)
 
@@ -20,12 +20,14 @@ CLI: Run the .exe file with at least one CLI argument. [Usage instructions can b
 
 ## CLI
 
+TODO
+
 # Development
 
 **Build instructions**: 
 
-A pyinstaller spec file is provided for generating an .exe for Windows. The one-folder option is used for speed. Generate and .exe using the command `pyinstaller MainWindow.spec`
+A pyinstaller spec file is provided for generating an .exe for Windows. The one-folder option is used for speed. Generate and .exe using the command `pyinstaller MainWindow.spec`. The debug version (comes with the console for logging)  can be generated using the CompileDebug specfile.
 
-* References
+# References
 * [Dependencies](https://github.com/TechnionComputationalMRILab/ImageUntangler/wiki/Dependencies)
 * [Developer's Notes](https://github.com/TechnionComputationalMRILab/ImageUntangler/wiki/Developer's-Notes)
