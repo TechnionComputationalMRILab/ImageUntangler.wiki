@@ -21,13 +21,3 @@ CLI: Run the .exe file with at least one CLI argument except `-clean`. [Usage in
 ## CLI
 
 TODO
-
-# Development
-
-**Build instructions**: 
-
-A pyinstaller spec file is provided for generating an .exe for Windows. The one-folder option is used for speed. Generate and .exe using the command `pyinstaller MainWindow.spec`. The debug version (comes with the console for logging)  can be generated using the CompileDebug specfile.
-
-# References
-* [Dependencies](https://github.com/TechnionComputationalMRILab/ImageUntangler/wiki/Dependencies)
-* [Developer's Notes](https://github.com/TechnionComputationalMRILab/ImageUntangler/wiki/Developer's-Notes)
