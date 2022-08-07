@@ -3,7 +3,7 @@ Developed by the Technion Computational MRI lab, this program reads DICOM MRI im
 ***
 # Usage
 
-GUI: Download the latest release and run the .exe file. [Basic usage tutorial](https://github.com/TechnionComputationalMRILab/ImageUntangler/wiki/Basic-usage)
+GUI: Download the latest release and run the .exe file. [Basic usage tutorial](https://github.com/TechnionComputationalMRILab/ImageUntangler/wiki/Basic-usage-(GUI))
 
 CLI: Run the .exe file with at least one CLI argument except `-clean`. [Usage instructions can be found here](https://github.com/TechnionComputationalMRILab/ImageUntangler/wiki/CLI-usage)
 
