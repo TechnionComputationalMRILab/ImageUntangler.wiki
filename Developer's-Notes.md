@@ -4,11 +4,6 @@ A pyinstaller spec file is provided for generating an .exe for Windows. The one-
 
 The program should theoretically compile for Linux/Mac as well, I just never tried it.
 
-# Current Issues
-
-- 
-
-
 # Maintenance
 
 ## Adding functions to toolbar
