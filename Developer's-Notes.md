@@ -1,3 +1,9 @@
+# Build instructions
+
+**Build instructions**: 
+
+A pyinstaller spec file is provided for generating an .exe for Windows. The one-folder option is used for speed. Generate and .exe using the command `pyinstaller MainWindow.spec`. The debug version (comes with the console for logging)  can be generated using the CompileDebug specfile.
+
 # Current Issues
 
 - 
