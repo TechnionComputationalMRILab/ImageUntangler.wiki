@@ -12,18 +12,9 @@ The program might appear to freeze for a while, depending on the size of the fol
 
 ## Option 2: Open using file dialog
 
-On the main window toolbar, click "New Case from File" 
-
-Alternatively, using the keyboard shortcut `ctrl+q`
-
-
-
+On the main window toolbar, click "New Case from File". Alternatively, using the keyboard shortcut `ctrl+q`
 
 Either of these options will add the opened case to the internal database. The case can then be re-opened using the "Open MRI Image" button on the main window.
-
-![image](https://user-images.githubusercontent.com/1752285/181514464-de2cc0a4-2d7d-484b-bb45-6b03e82dffd8.png)
-
-
 
 # Usage
 
@@ -31,16 +22,11 @@ Either of these options will add the opened case to the internal database. The c
 
 By default, the left mouse button + drag function is set to changing the image contrast.
 
-
-// demo on changing window/angle
-
+![1448](https://user-images.githubusercontent.com/1752285/183289396-e16e11ff-a2b9-4d22-b195-d661664f7b85.gif)
 
 Click the Length button to add points for length measurement
 
-
-// demo on measuring lengths
-
-
+![14482](https://user-images.githubusercontent.com/1752285/183289412-df5b1ee1-a771-4aa3-97fe-40ea205a0a0e.gif)
 
 Click the MPR to add points for calculating the centerline
 
