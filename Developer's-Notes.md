@@ -6,9 +6,12 @@ The program should theoretically compile for Linux/Mac as well, I just never tri
 
 # Internal database EER Diagram
 
-(`metadata` table not filled out, but it's the metadata of the DICOM files like the manufacturer name, etc)
+* `metadata` table not filled out, but it's the metadata of the DICOM files like the manufacturer name, etc
+* xyz coordinates are stored as ITK indices
+* length measurements (in the display panel) are measured using physical coordinates, saved as millimeters
 
 ![aaa](https://user-images.githubusercontent.com/1752285/199509251-78c87992-29e1-4d3d-be75-3db8c8b4408a.png)
+
 
 
 # Maintenance
