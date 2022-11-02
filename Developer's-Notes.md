@@ -4,6 +4,13 @@ A pyinstaller spec file is provided for generating an .exe for Windows. The one-
 
 The program should theoretically compile for Linux/Mac as well, I just never tried it.
 
+# Internal database EER Diagram
+
+(`metadata` table not filled out, but it's the metadata of the DICOM files like the manufacturer name, etc)
+
+![aaa](https://user-images.githubusercontent.com/1752285/199509251-78c87992-29e1-4d3d-be75-3db8c8b4408a.png)
+
+
 # Maintenance
 
 ## Adding functions to toolbar
