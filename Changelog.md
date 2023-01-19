@@ -1,4 +1,15 @@
-## v.4.3.0 -> v4.5.0
+## Planned changes
 
-* added a way to modify the internal database
-* added tables for internal metadata, lengths measured in the CL panel
+* add a way to modify the internal database
+* add tables for internal metadata, lengths measured in the CL panel
+
+* move calculation of shortest path to background thread
+
+## v.4.4 -> v4.5
+
+- added computation for the shortest path algorithm
+
+## 4.3 -> 4.4
+
+* preprocessing folders no longer freezes the program
+* moved the toolbar to a dedicated floating panel

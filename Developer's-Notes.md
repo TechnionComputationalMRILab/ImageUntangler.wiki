@@ -6,7 +6,7 @@ The program should theoretically compile for Linux/Mac as well, I just never tri
 
 # Internal database EER Diagram
 
-* `metadata` table not filled out, but it's the metadata of the DICOM files like the manufacturer name, etc
+* `metadata` table is not filled out in the diagram below, but it's the metadata of the DICOM files like the manufacturer name, etc
 * xyz coordinates are stored as ITK indices
 * length measurements (in the display panel) are measured using physical coordinates, saved as millimeters
 
@@ -16,11 +16,12 @@ The program should theoretically compile for Linux/Mac as well, I just never tri
 
 # Maintenance
 
-## Adding functions to toolbar
+## ~~Adding functions to toolbar~~
 
-* Add button to `gui.display.toolbar.py` with a `clicked.connect(lambda: function(model))`
-* Create function in `gui.display.toolbar_connect.py` that refers to the desired functionality in `app.gui_data_handling.case_model.py`
-* If the function also needs to interact with the centerline, check if `self.centerline_model` exists in `case_model.py` and add the function in `app.gui_data_handling.centerline_model.py`
+Toolbar has been depreciated as of v4.4
+
+TODO: write about how to add functions to the control panel
+
 
 ## Creating new file readers
 

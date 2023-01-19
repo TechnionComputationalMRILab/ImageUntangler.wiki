@@ -1,0 +1,38 @@
+- [ ] Display DICOM files
+	- [ ] Open images from case selector
+	- [ ] Open images from file dialog
+	- [ ] Change window/level
+	- [ ] Adjust slices
+- [ ] Annotation
+	- [ ] Measure length
+	- [ ] Add points for MPR
+	- [ ] Add points and change slice - points should stay where they were
+	- [ ] Highlight MPR points
+	- [ ] Edit MPR points
+	- [ ] Toggle intermediate points
+	- [ ] Undo MPR point placement
+	- [ ] Clear all points
+- [ ] Centerline
+	- [ ] Calculate centerline
+	- [ ] highlight points from centerline to display
+	- [ ] highlight points from display to centerline
+- [ ] Timer
+	- [ ] Start
+	- [ ] Stop
+	- [ ] Resume
+	- [ ] Pause
+- [ ] Save
+	- [ ] length points
+	- [ ] mpr points
+	- [ ] timer data
+- [ ] Load
+	- [ ] length points
+	- [ ] mpr points
+- [ ] Scanner
+	- [ ] Create metadata DB
+	- [ ] Export time data
+	- [ ] Export metadata 
+	- [ ] Export sequence report
+- [ ] QOL
+	- [ ] controls should be reset for every new case
+	- [ ] make sure that the help text actually does what it says it does
